@@ -4,4 +4,4 @@ Fields
     budget: Budget in cents
     allocated: Allocated cents
     unallocated: Remaining cents
-    verified: Independent baseline verifier result
+    verified: Independent baseline verifier result (1 = pass, 0 = fail)
