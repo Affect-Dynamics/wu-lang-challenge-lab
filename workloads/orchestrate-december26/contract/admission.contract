@@ -5,7 +5,8 @@ Require
     allocated >= 0
     unallocated >= 0
     allocated + unallocated = budget
-    verified = true
+    verified = 1
 
 Guarantee
     allocated + unallocated = budget
+    verified = 1
