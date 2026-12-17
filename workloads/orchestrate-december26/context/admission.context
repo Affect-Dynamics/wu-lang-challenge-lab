@@ -1,0 +1,7 @@
+Allocation admission context
+
+Fields
+    budget: Budget in cents
+    allocated: Allocated cents
+    unallocated: Remaining cents
+    verified: Independent baseline verifier result
