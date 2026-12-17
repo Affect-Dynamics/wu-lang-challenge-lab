@@ -4,7 +4,7 @@ Intake
     budget: integer
     allocated: integer
     unallocated: integer
-    verified: boolean
+    verified: integer
 
 Capability
 
@@ -12,4 +12,4 @@ Outtake
     budget: integer
     allocated: integer
     unallocated: integer
-    verified: boolean
+    verified: integer
